@@ -1,8 +1,10 @@
 [tools]
 node = "lts"
+"npm:@agegr/pi-web" = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
 "npm:@excalidraw/cli" = "latest"
 "npm:@firecrawl/anydoc" = "latest"
 
 [settings]
 self_update.auto = true
+minimum_release_age_excludes = ["npm:@earendil-works/pi-coding-agent", "npm:@agegr/pi-web"]
