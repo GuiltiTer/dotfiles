@@ -56,7 +56,7 @@ return {
 					[key("t", "tabs")] = url("raycast://extensions/loris/safari/cloud-tabs"),
 				},
 
-				[key("t", "terminal")] = app("ghostty"),
+				[key("t", "terminal")] = app("Rex"),
 				[key("b", "safari")] = app("Safari"),
 
 				[key("a", "actions")] = url("raycast-x://extensions/raycast/navigation/search-menu-bar-items"),

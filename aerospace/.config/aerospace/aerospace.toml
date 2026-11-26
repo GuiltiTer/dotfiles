@@ -13,7 +13,6 @@
 
 config-version = 2
 
-
 start-at-login                     = true
 auto-reload-config                 = true
 default-root-container-layout      = "accordion"
@@ -189,7 +188,6 @@ accordion-padding = 32
     y = ["workspace Y", "mode main"]
     z = ["workspace Z", "mode main"]
 
-
     shift-1 = ["move-node-to-workspace 1", "workspace 1", "mode main"]
     shift-2 = ["move-node-to-workspace 2", "workspace 2", "mode main"]
     shift-3 = ["move-node-to-workspace 3", "workspace 3", "mode main"]
@@ -278,6 +276,10 @@ accordion-padding = 32
 
 [[on-window-detected]]
     if  = "test %{app-bundle-id} = com.mitchellh.ghostty"
+    run = "move-node-to-workspace 3"
+
+[[on-window-detected]]
+    if  = "test %{app-bundle-id} = com.superlogical.rex"
     run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
