@@ -7,6 +7,9 @@ export XDG_CONFIG_HOME="$HOME/.config"
 export EDITOR=/opt/homebrew/bin/nvim
 export VISUAL=$EDITOR
 
+# brew
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
 # pager
 export PAGER=less
 export LESS='-FRX'
