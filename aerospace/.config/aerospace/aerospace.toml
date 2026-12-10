@@ -13,6 +13,7 @@
 
 config-version = 2
 
+experimental-native-tabs           = true
 start-at-login                     = true
 auto-reload-config                 = true
 default-root-container-layout      = "accordion"
