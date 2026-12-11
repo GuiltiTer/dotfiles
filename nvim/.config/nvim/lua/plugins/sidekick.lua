@@ -18,8 +18,8 @@ return {
   opts = {
     cli = {
       mux = {
-        enabled = true,
-        backend = vim.env.REX_BLOCK and "rex" or "tmux",
+        enabled = vim.env.REX_BLOCK ~= nil,
+        backend = "rex",
         create = "split",
       },
       ---@class sidekick.win.Opts
