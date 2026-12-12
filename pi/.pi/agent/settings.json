@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.9.1",
+  "lastChangelogVersion": "1.10.0",
   "theme": "tokyo-night",
   "defaultModel": "gpt-6-luna",
   "defaultProvider": "openai-codex",
@@ -31,7 +31,7 @@
   "deviceId": "e20e65a1-b7e2-438d-9e00-c92395026651",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1",
     "{\"source\":\"npm:@narumitw/pi-worktree\",\"scope\":\"user\"}": "0.51.18",
     "{\"source\":\"npm:pi-blackhole\",\"scope\":\"user\"}": "0.5.20",
     "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.1",

@@ -52,16 +52,16 @@ return {
 				[key("f", "find")] = {
 					[key("d", "downloads")] = shell("open ~/Downloads"),
 					[key("u", "user")] = shell("open ~"),
-					[key("f", "find")] = url("raycast-x://extensions/raycast/file-search/search-files"),
-					[key("t", "tabs")] = url("raycast://extensions/loris/safari/cloud-tabs"),
+					[key("f", "find")] = url("tinycast://command/search-files"),
+					[key("t", "tabs")] = url("tinycast://extensions/safari/cloud-tabs"),
 				},
 
 				[key("t", "terminal")] = app("Rex"),
 				[key("b", "safari")] = app("Safari"),
 
-				[key("a", "actions")] = url("raycast-x://extensions/raycast/navigation/search-menu-bar-items"),
-				[key("e", "emoji")] = url("raycast-x://extensions/raycast/emoji-symbols/search-emoji-symbols"),
-				[key("k", "kill")] = url("raycast-x://extensions/rolandleth/kill-process/index"),
+				[key("a", "actions")] = url("tinycast://command/search-menu-items"),
+				[key("e", "emoji")] = url("tinycast://command/search-emoji"),
+				[key("k", "kill")] = url("tinycast://extensions/kill-process/index"),
 			}
 
 			hs.hotkey.bind({ "ctrl", "shift", "alt", "cmd" }, "space", rb.recursiveBind(keymap))
