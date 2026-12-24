@@ -33,3 +33,6 @@ path+=("/opt/homebrew/opt/curl/bin")
 
 # obsidian
 path+=("/Applications/Obsidian.app/Contents/MacOS")
+
+# mise
+eval "$(mise activate zsh)"
